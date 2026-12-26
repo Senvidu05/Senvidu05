@@ -1,7 +1,8 @@
-Hello!
-I am Senvidu Wijethunga
-BICT Undergraduate, 
-University of Ruhuna
-2026.12.26
+# Hi there, I'm Senvidu Wijethunga! 👋
 
-further more....Loading
+🎓 **BICT Undergraduate** at University of Ruhuna
+
+- 🚀 Building projects and documenting my learning journey
+- 🌱 Always open to learning new technologies
+
+> "Further more... Loading ⏳"
